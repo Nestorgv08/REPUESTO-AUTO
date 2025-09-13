@@ -18,6 +18,6 @@ export const products = [
     name: 'ARO 17 tipo 1374 17X7.0 4X100 35 73.1 G1MF',
     price: 1507.00,
     image: '/src/img/ARO.png',
-    description: 'ARO PARA LLANTA DE 17 PULGADAS',
+    description: 'ARO PARA LLANTA DE 17 PULGADAS.',
   },
 ]
